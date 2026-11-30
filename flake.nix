@@ -26,8 +26,7 @@
     };
 
     sonora = {
-      url = "github:sonorahq/sonora";
-      inputs.nixpkgs.follows = "nixpkgs";
+      url = "github:sonorahq/sonora/stable";
     };
 
     umbriel.url = "github:noctalia-dev/umbriel";
