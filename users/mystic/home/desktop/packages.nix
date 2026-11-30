@@ -9,6 +9,7 @@
     cool-retro-term
     fastfetch
     hyfetch
+    wine
 
     # Editors
     foliate

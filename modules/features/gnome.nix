@@ -12,29 +12,30 @@
   # on convertibles. Harmless on machines without these sensors.
   hardware.sensor.iio.enable = true;
 
+  # # Moved extions to /users/mystic/home/desktop/gnome.nix
   # GNOME extensions. Installing them only makes them available: switch them
   # on in the Extensions app. Machine-specific ones belong in the host's own
   # systemPackages (see hosts/nasher).
-  environment.systemPackages = with pkgs; [
-    gnomeExtensions.transparent-top-bar-adjustable-transparency
-    gnomeExtensions.advanced-alttab-window-switcher
-    gnomeExtensions.compiz-windows-effect
-    gnomeExtensions.clipboard-indicator
-    gnomeExtensions.applications-menu
-    gnomeExtensions.burn-my-windows
-    gnomeExtensions.just-perfection
-    gnomeExtensions.blur-my-shell
-    gnomeExtensions.dash-to-panel
-    gnomeExtensions.dash-to-dock
-    gnomeExtensions.appindicator
-    gnomeExtensions.glocalsend
-    # gnomeExtensions.gsconnect
-    gnomeExtensions.medialine
-    gnomeExtensions.caffeine
-    gnomeExtensions.hot-edge
-    gnomeExtensions.arcmenu
-    gnomeExtensions.copyous
-  ];
+  # environment.systemPackages = with pkgs; [
+  #   gnomeExtensions.transparent-top-bar-adjustable-transparency
+  #   gnomeExtensions.advanced-alttab-window-switcher
+  #   gnomeExtensions.compiz-windows-effect
+  #   gnomeExtensions.clipboard-indicator
+  #   gnomeExtensions.applications-menu
+  #   gnomeExtensions.burn-my-windows
+  #   gnomeExtensions.just-perfection
+  #   gnomeExtensions.blur-my-shell
+  #   gnomeExtensions.dash-to-panel
+  #   gnomeExtensions.dash-to-dock
+  #   gnomeExtensions.appindicator
+  #   gnomeExtensions.glocalsend
+  #   # gnomeExtensions.gsconnect
+  #   gnomeExtensions.medialine
+  #   gnomeExtensions.caffeine
+  #   gnomeExtensions.hot-edge
+  #   gnomeExtensions.arcmenu
+  #   gnomeExtensions.copyous
+  # ];
 
   # Trim the default GNOME app set.
   environment.gnome.excludePackages = with pkgs; [
