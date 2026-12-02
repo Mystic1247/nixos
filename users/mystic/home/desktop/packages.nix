@@ -9,6 +9,7 @@
     cool-retro-term
     fastfetch
     hyfetch
+    python3
     wine
 
     # Editors
@@ -39,6 +40,8 @@
     discord
 
     # Games
+    steam
+    steam-run
     freesmlauncher
 
     # Creative
