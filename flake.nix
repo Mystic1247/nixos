@@ -16,7 +16,7 @@
     };
 
     freesmlauncher = {
-      url = "github:FreesmTeam/FreesmLauncher";
+      url = "github:FreesmTeam/FreesmLauncher/2.3.2";
       # inputs.nixpkgs.follows = "nixpkgs";
     };
 
