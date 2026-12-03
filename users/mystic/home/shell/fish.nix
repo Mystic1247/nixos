@@ -17,7 +17,7 @@
       ll = "eza --icons --group-directories-first -l";
       la = "eza --icons --group-directories-first -la";
       tree = "eza --tree --icons";
-      cat = "bat";
+      catt = "bat";
     };
 
     # Shortcuts: abbreviations expand into the full command as you type, so you

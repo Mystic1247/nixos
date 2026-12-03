@@ -18,6 +18,7 @@ in
     "drawing-tablet"
     "flatpak"
     "fonts"
+    "gaming"
     "gnome"
     "niri"
     "printing"

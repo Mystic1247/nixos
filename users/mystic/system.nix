@@ -27,6 +27,7 @@ in
       "podman"
       "input"
       "keyd"
+      "gamemode" # exists once features/gaming.nix is on the host
     ];
 
     # fish is not POSIX-compatible, so it is only a login shell for this user.

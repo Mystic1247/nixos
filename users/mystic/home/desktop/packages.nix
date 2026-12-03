@@ -10,7 +10,6 @@
     fastfetch
     hyfetch
     python3
-    wine
 
     # Editors
     foliate
@@ -40,9 +39,18 @@
     discord
 
     # Games
-    steam
-    steam-run
+    # Steam, Proton-GE, protontricks, GameMode and gamescope are system-level:
+    # (see modules/features/gaming.nix.)
     freesmlauncher
+    lutris # Epic/GOG/itch/emulators and custom Wine prefixes
+    heroic # Epic, GOG and Amazon games
+    mangohud # FPS/frametime overlay: `mangohud %command%` in Steam
+    goverlay # GUI to configure MangoHud
+
+    # Windows compatibility
+    wineWow64Packages.stagingFull
+    winetricks
+    bottles
 
     # Creative
     krita

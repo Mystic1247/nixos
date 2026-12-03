@@ -66,6 +66,26 @@ Format all Nix files with `nix fmt`.
 
 **A user**: copy `users/mystic`, then add the name to `users = [ ... ]` on the hosts that need it.
 
+## Gaming
+
+Split the same way as everything else: the system part is `modules/features/gaming.nix`
+(Steam with Proton-GE, GameMode, gamescope), the apps are the *Games* and
+*Windows compatibility* groups in `users/mystic/home/desktop/packages.nix`
+(Lutris, Heroic, Bottles, Wine, winetricks, MangoHud).
+
+Steam launch options worth knowing (Properties → General):
+
+| Option                                  | Does                                  |
+| --------------------------------------- | ------------------------------------- |
+| `gamemoderun %command%`                 | GameMode performance tweaks           |
+| `mangohud %command%`                    | FPS / frametime overlay               |
+| `gamescope -W 1920 -H 1080 -f -- %command%` | scale / fullscreen via gamescope  |
+| `PROTON_ENABLE_WAYLAND=1 %command%`     | try Proton's native Wayland driver    |
+
+Combine them: `gamemoderun mangohud %command%`. Proton-GE is picked per game under
+Properties → Compatibility. Remote Play and LAN transfers are off until you uncomment
+the `openFirewall` lines in `gaming.nix`.
+
 ## Shell: fish
 
 The login shell is fish (`users/mystic/system.nix`). root and system scripts still use bash,
