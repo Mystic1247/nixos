@@ -1,18 +1,18 @@
 # Graphical, silent boot: Plymouth splash and no kernel/udev chatter.
-# For graphical machines only; a server wants to see its boot messages.
+# Not used for Servers.
 
 { ... }:
 
 {
   boot.plymouth = {
-    enable = true; # also adds the "splash" kernel parameter
-    theme = "bgrt"; # manufacturer logo from the firmware
+    enable = true;
+    theme = "bgrt";
   };
 
-  boot.consoleLogLevel = 0; # sets loglevel=0; only add `loglevel=` params through this option
+  boot.consoleLogLevel = 0;
   boot.kernelParams = [
     "quiet"
-    "boot.shell_on_fail" # still get a shell if the root filesystem fails to mount
+    "boot.shell_on_fail"
     "rd.systemd.show_status=false"
     "rd.udev.log_level=3"
     "udev.log_priority=3"

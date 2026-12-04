@@ -8,8 +8,7 @@
   services.displayManager.gdm.enable = true;
   services.desktopManager.gnome.enable = true;
 
-  # Accelerometer / ambient light support, so GNOME can auto-rotate the screen
-  # on convertibles. Harmless on machines without these sensors.
+  # Auto-rotate
   hardware.sensor.iio.enable = true;
 
   # # Moved extions to /users/mystic/home/desktop/gnome.nix
