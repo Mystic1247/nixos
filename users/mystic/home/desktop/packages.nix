@@ -47,17 +47,16 @@
     mangohud # FPS/frametime overlay: `mangohud %command%` in Steam
     goverlay # GUI to configure MangoHud
 
-    godot
-    unityhub
-
     # Windows compatibility
     wineWow64Packages.stagingFull
     winetricks
     bottles
 
     # Creative
+    godot
     krita
     anki
+    godot_4-export-templates-bin
 
     # GNOME tweaking and Windows apps
     gnome-extension-manager

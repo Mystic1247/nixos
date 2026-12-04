@@ -14,6 +14,8 @@
     nixfmt # formatter
   ];
 
+  xdg.portal.xdgOpenUsePortal = true;
+
   # Allow binaries built outside nixpkgs (e.g. pre-compiled SDKs pulled in by
   # some dev shells) to run on NixOS. NixOS has a non-standard dynamic linker
   # path, so foreign ELF binaries fail with "No such file or directory" without this.
