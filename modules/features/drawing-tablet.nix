@@ -25,7 +25,7 @@
     main = {
       f13 = "equal"; # zoom in
       f14 = "minus"; # zoom out
-      f15 = "toggle(brush)"; # to set for aux through OTD
+      f15 = "oneshot(brush)"; # to set for aux through OTD
       f16 = "toggle(rotate)"; # to set for aux though OTD
     };
 
