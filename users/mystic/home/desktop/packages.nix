@@ -59,11 +59,13 @@
     godot_4-export-templates-bin
 
     # GNOME tweaking and Windows apps
+    eyedropper
     gnome-extension-manager
-    gnome-tweaks
-    refine
+    # gnome-tweaks
+    # refine
     winboat
 
     freedownloadmanager
+    bibata-cursors
   ];
 }

@@ -86,6 +86,17 @@ Combine them: `gamemoderun mangohud %command%`. Proton-GE is picked per game und
 Properties → Compatibility. Remote Play and LAN transfers are off until you uncomment
 the `openFirewall` lines in `gaming.nix`.
 
+## Drawing tablet (UGEE M908)
+
+The daemon is system-level (`modules/features/drawing-tablet.nix`); the tablet definition with
+wheel support (`M908.json`) is linked by `users/mystic/home/desktop/opentabletdriver.nix`
+(edit it in the repo, rebuild, then `systemctl --user restart opentabletdriver`).
+
+Wheel modes are done in keyd, not by swapping OpenTabletDriver profiles. In OpenTabletDriver
+the wheel is bound to `F13`/`F14` and two tablet buttons to `F15`/`F16`; keyd turns those into
+zoom (default), brush size (`F15` toggles) or rotate (`F16` toggles). The mappings are in
+`drawing-tablet.nix`.
+
 ## Shell: fish
 
 The login shell is fish (`users/mystic/system.nix`). root and system scripts still use bash,

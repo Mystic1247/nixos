@@ -15,7 +15,9 @@
   # GNOME extensions. Installing them only makes them available: switch them
   # on in the Extensions app. Machine-specific ones belong in the host's own
   # systemPackages (see hosts/nasher).
-  # environment.systemPackages = with pkgs; [
+  environment.systemPackages = with pkgs; [
+    gnome-tweaks
+    refine
   #   gnomeExtensions.transparent-top-bar-adjustable-transparency
   #   gnomeExtensions.advanced-alttab-window-switcher
   #   gnomeExtensions.compiz-windows-effect
@@ -34,7 +36,7 @@
   #   gnomeExtensions.hot-edge
   #   gnomeExtensions.arcmenu
   #   gnomeExtensions.copyous
-  # ];
+  ];
 
   # Trim the default GNOME app set.
   environment.gnome.excludePackages = with pkgs; [

@@ -13,7 +13,7 @@
       inputs.nix-fdm.packages.${prev.stdenv.hostPlatform.system}.default.overrideAttrs
         (old: {
           src = old.src.overrideAttrs {
-            outputHash = "sha256-XLFyp12RtIuDC1JO/sojFXk0WJX833bVesaocwi9CDI=";
+            outputHash = "sha256-cxPrK6cJbfULF1GQSQJN9wL57vCTOJ22C8Y6Z1O4+mA=";
           };
         });
   }) # pkgs.freedownloadmanager
