@@ -12,7 +12,8 @@
   hardware.uinput.enable = true;
 
   # Wheel modes (zoom / brush size / rotate),
-  # very hacky method using keyd:
+  # very hacky method using keyd, but it works
+  # well enough.
   #
   #  wheel clockwise          -> F13
   #  wheel counter-clockwise  -> F14
