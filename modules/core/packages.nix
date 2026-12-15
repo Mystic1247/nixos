@@ -15,4 +15,9 @@
     btop
     gnupg
   ];
+
+  services.locate = {
+    enable = true;
+    package = pkgs.plocate;
+  };
 }
