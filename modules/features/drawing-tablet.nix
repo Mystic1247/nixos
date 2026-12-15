@@ -17,8 +17,9 @@
   #
   #  wheel clockwise          -> F13
   #  wheel counter-clockwise  -> F14
-  #  a tablet button          -> F15  (toggle brush-size mode)
-  #  another tablet button    -> F16  (toggle rotate mode)
+  #  toggle brush size mode   -> F15
+  #  toggle rotate mode       -> F16
+  #  toggle scrolling         -> F17
   #
   services.keyd.enable = true;
 
@@ -26,18 +27,24 @@
     main = {
       f13 = "equal"; # zoom in
       f14 = "minus"; # zoom out
-      f15 = "toggle(brush)"; # to set for aux through OTD
-      f16 = "toggle(rotate)"; # to set for aux though OTD
+      f15 = "toggle(brush)";  # to set for aux through OTD
+      f16 = "toggle(rotate)"; # to set for aux through OTD
+      f17 = "toggle(scroll)"; # to set for aux through OTD
     };
 
     brush = {
       f13 = "rightbrace"; # bigger brush
-      f14 = "leftbrace"; # smaller brush
+      f14 = "leftbrace";  # smaller brush
     };
 
     rotate = {
       f13 = "6"; # rotate canvas right
       f14 = "4"; # rotate canvas left
+    };
+
+    scroll = {
+      f13 = "down"; # scroll down
+      f14 = "up";   # scroll up
     };
   };
 }
