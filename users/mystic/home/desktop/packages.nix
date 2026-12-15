@@ -30,7 +30,7 @@
     ytmdesktop
     inputs.sonora.packages.${pkgs.stdenv.hostPlatform.system}.default
     gnome-podcasts
-    kasts
+    kdePackages.kasts
 
     # Audio/video downloaders and file transfer
     freedownloadmanager
