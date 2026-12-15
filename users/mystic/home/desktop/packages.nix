@@ -9,6 +9,8 @@
     cool-retro-term
     fastfetch
     hyfetch
+
+    # Scripting and dev
     python3
 
     # Editors and reading
@@ -19,8 +21,6 @@
     zed-editor
 
     # Music, audio, and media players
-    cava
-    cavasik
     musicpod
     nuclear
     pear-desktop
@@ -29,6 +29,10 @@
     vlc
     ytmdesktop
     inputs.sonora.packages.${pkgs.stdenv.hostPlatform.system}.default
+    # Audio visualizers
+    cava
+    cavasik
+    # Podcasts
     gnome-podcasts
     kdePackages.kasts
 
