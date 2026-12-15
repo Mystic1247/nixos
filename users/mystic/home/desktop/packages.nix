@@ -5,67 +5,71 @@
 
 {
   home.packages = with pkgs; [
-    # Terminal tools
+    # Terminals and system info
     cool-retro-term
     fastfetch
     hyfetch
     python3
 
-    # Editors
+    # Editors and reading
     foliate
     helix
     micro
     obsidian
     zed-editor
 
-    # Music and audio
+    # Music, audio, and media players
     cava
     cavasik
+    musicpod
     nuclear
-    parabolic
-    localsend
     pear-desktop
-    ytmdesktop
-    monophony
-    spotify
     rmpc
+    spotify
     vlc
+    ytmdesktop
     inputs.sonora.packages.${pkgs.stdenv.hostPlatform.system}.default
+    gnome-podcasts
+    kasts
+
+    # Audio/video downloaders and file transfer
+    freedownloadmanager
+    localsend
+    monophony
+    parabolic
 
     # Browsers and chat
     helium
     inputs.zen-browser.packages.${pkgs.stdenv.hostPlatform.system}.default
-    vesktop
     discord
+    vesktop
 
     # Games
     # Steam, Proton-GE, protontricks, GameMode and gamescope are system-level:
     # (see modules/features/gaming.nix.)
     freesmlauncher
-    lutris # Epic/GOG/itch/emulators and custom Wine prefixes
-    heroic # Epic, GOG and Amazon games
-    mangohud # FPS/frametime overlay: `mangohud %command%` in Steam
-    goverlay # GUI to configure MangoHud
+    lutris
+    heroic
+    mangohud
+    goverlay
 
-    # Windows compatibility
+    # Windows compatibility and apps
     wineWow64Packages.stagingFull
     winetricks
     bottles
+    winboat
 
-    # Creative
-    godot
-    krita
+    # Creative and study
     anki
+    godot
     godot_4-export-templates-bin
+    krita
 
-    # GNOME tweaking and Windows apps
+    # Desktop appearance and GNOME tweaks
+    bibata-cursors
     eyedropper
     gnome-extension-manager
     # gnome-tweaks
     # refine
-    winboat
-
-    freedownloadmanager
-    bibata-cursors
   ];
 }
