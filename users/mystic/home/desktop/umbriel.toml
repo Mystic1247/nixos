@@ -1,14 +1,6 @@
-# Umbriel configuration, managed by Nix (users/mystic/home/desktop/umbriel.nix).
-# Copy of upstream examples/config.toml with two changes: general.autostart
-# starts Noctalia, and Mod+Return spawns ghostty instead of kitty.
-# Upstream's header follows.
-#
-# Copy this file to ~/.config/umbriel/config.toml. Most changes apply when the
-# file is saved. Check edits with `umbriel config validate`.
+# Umbriel configuration -> users/mystic/home/desktop/umbriel.nix
 #
 # Complete reference: https://docs.noctalia.dev/umbriel/
-#
-# Commented settings below are examples, not built-in defaults.
 
 # ==============================================================================
 # Includes

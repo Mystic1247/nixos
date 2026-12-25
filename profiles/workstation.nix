@@ -22,10 +22,12 @@ in
     "gnome"
     "niri"
     "printing"
+    "quickshell"
     "quiet-boot"
     "virt"
     "kde-connect"
     "noctalia"
     "umbriel"
+    "wm-tools"
   ];
 }

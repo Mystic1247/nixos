@@ -7,3 +7,6 @@
 # Result symlinks from nix build
 result
 result-*
+
+# Written by Quickshell, specific to each machine
+.qmlls.ini

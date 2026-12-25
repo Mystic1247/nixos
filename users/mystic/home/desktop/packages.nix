@@ -39,6 +39,8 @@
     # Audio/video downloaders and file transfer
     freedownloadmanager
     localsend
+    deskflow
+    deskreen
     monophony
     parabolic
 

@@ -33,6 +33,9 @@
 
         "editor.formatOnSave" = true;
         "nix.formatterPath" = "nixfmt";
+
+        # For the "Qt Qml" extension: use the qmlls from nixpkgs.
+        "qt-qml.qmlls.customExePath" = "/run/current-system/sw/bin/qmlls";
       };
     };
   };

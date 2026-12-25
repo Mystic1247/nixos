@@ -1,0 +1,98 @@
+// Charfetch :3
+{
+    "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+    "logo": {
+        "source": "/home/mystic/.nixos/users/mystic/home/desktop/fastfetch/NixOS.png",
+        "type": "auto",
+        "width": 32,
+        "padding": {
+            "top": 1,
+            "right": 4,
+            "left": 3
+        }
+    },
+    "display": {
+        "separator": " "
+    },
+    "modules": [
+        {
+            "key": "╭───────────╮",
+            "type": "custom"
+        },
+        {
+            "key": "│ {##4B6BB1}  User   {#keys}│",
+            "type": "title",
+            "format": "{user-name}"
+        },
+        {
+            "key": "│ {##4B6BB1}󰇅  Host   {#keys}│",
+            "type": "title",
+            "format": "{host-name}"
+        },
+        {
+            "condition": {
+                "!system": "macOS"
+            },
+            "type": "disk",
+            "keyIcon": "",
+            "key": "│{##4B6BB1} {icon}  OS Age{#keys} │",
+            "folders": "/",
+            "format": "{days} days [{create-time:10}]"
+        },
+        {
+            "key": "│ {##4B6BB1}󰅐  Uptime {#keys}│",
+            "type": "uptime"
+        },
+        {
+            "key": "│ {##4B6BB1}{icon}  Distro {#keys}│",
+            "type": "os"
+        },
+        {
+            "key": "│ {##4B6BB1}  Kernel {#keys}│",
+            "type": "kernel"
+        },
+        {
+            "key": "│ {##4B6BB1}  WM     {#keys}│",
+            "type": "wm"
+        },
+        {
+            "key": "│ {##4B6BB1}󰇄  Desktop{#keys}│",
+            "type": "de"
+        },
+        {
+            "key": "│ {##4B6BB1}  Term   {#keys}│",
+            "type": "terminal"
+        },
+        {
+            "key": "│ {##4B6BB1}  Shell  {#keys}│",
+            "type": "shell"
+        },
+        {
+            "key": "│ {##4B6BB1}󰍛  CPU    {#keys}│",
+            "type": "cpu",
+            "showPeCoreCount": true
+        },
+        {
+            "key": "│ {##4B6BB1}󰉉  Disk   {#keys}│",
+            "type": "disk",
+            "folders": "/"
+        },
+        {
+            "key": "│ {##4B6BB1}  RAM    {#keys}│",
+            "type": "memory"
+        },
+        {
+            "key": "├───────────┤",
+            "type": "custom"
+        },
+        {
+            "key": "│ {##4B6BB1}  Colors {#keys}│",
+            "type": "colors",
+            "symbol": "circle"
+        },
+        {
+            "key": "╰───────────╯",
+            "type": "custom"
+        }
+    ]
+}

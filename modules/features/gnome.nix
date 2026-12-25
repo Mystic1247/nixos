@@ -8,6 +8,11 @@
   services.displayManager.gdm.enable = true;
   services.desktopManager.gnome.enable = true;
 
+  # No fixed default session, so GDM keeps the one picked last (GNOME until
+  # something is picked). Any other value is re-applied each time GDM starts.
+  # This also overrides the "niri" default from nixpkgs' niri module.
+  services.displayManager.defaultSession = null;
+
   # Auto-rotate
   hardware.sensor.iio.enable = true;
 
