@@ -10,7 +10,7 @@
   # Nix language tooling (the editor config in users/<name>/home/desktop/vscode.nix
   # expects both on the PATH).
   environment.systemPackages = with pkgs; [
-    nil # language server
+    nixd # language server (previosuly: nil)
     nixfmt # formatter
   ];
 
